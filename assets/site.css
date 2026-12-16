@@ -1,8 +1,8 @@
 /* Neubright Home Care. Colors, fonts and wordmark are Carlo's originals. */
 :root{
   --navy:#0f2233; --navy-2:#16304a; --navy-3:#0a1826;
-  --ink:#41586b; --ink-soft:#6b8194;
-  --sky:#38b6ff; --sky-deep:#1481c4; --sky-pale:#bfe4fb;
+  --ink:#41586b; --ink-soft:#597085;
+  --sky:#38b6ff; --sky-deep:#0f74b3; --sky-pale:#bfe4fb;
   --mist:#eef7fd; --haze:#e2eff8; --white:#fff; --line:#dbe6ee;
   --shell:min(1240px,100% - 3rem);
   --ease:cubic-bezier(.32,.72,0,1);
@@ -24,6 +24,7 @@ p{text-wrap:pretty}
 .shell{width:var(--shell);margin-inline:auto}
 .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.7rem 1rem;z-index:100}
 .skip:focus{left:0}
+[id]{scroll-margin-top:84px}
 
 .eyebrow{font-size:.95rem;font-weight:600;color:var(--sky-deep);margin-bottom:.9rem}
 .lede{font-size:clamp(1.08rem,1rem + .35vw,1.25rem);line-height:1.6;max-width:58ch}
@@ -212,13 +213,14 @@ a.box:hover{text-decoration:none;background:var(--mist)}
 .qa{display:grid}
 .qa > div{padding:1.6rem 0;border-top:1px solid var(--line)}
 .qa > div:first-child{border-top:0;padding-top:0}
-.qa dt{font-family:var(--serif);color:var(--navy);font-size:1.4rem;line-height:1.2;margin-bottom:.55rem}
-.qa dd{max-width:62ch}
+.qa h3{font-weight:400;font-family:var(--serif);color:var(--navy);font-size:1.4rem;line-height:1.2;margin-bottom:.55rem}
+.qa p{max-width:62ch}
 .band .qa > div{border-color:var(--sky-pale)}
 .faq-groups{display:grid;gap:clamp(3.5rem,7vw,6rem)}
 
 .related{border-top:1px solid var(--line);padding:1.75rem 0;font-size:.98rem}
 .related .shell{display:flex;flex-wrap:wrap;gap:.6rem 1.75rem;align-items:center}
+.related .shell + .shell{margin-top:.6rem}
 .related span{color:var(--ink-soft)}
 .related a{font-weight:600}
 
