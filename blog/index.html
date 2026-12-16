@@ -22,8 +22,10 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/look.css">
+<script>try{if(sessionStorage.getItem("nb")){sessionStorage.removeItem("nb");document.documentElement.className="arriving"}}catch(e){}</script>
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script type="application/ld+json">
@@ -47,17 +49,16 @@
 }
 </script>
 </head>
-<body>
+<body class="o4">
+<div class="loader" aria-hidden="true"><div class="loader-mark"><img class="dim" src="/assets/logo-white.png" width="760" height="247" alt=""><img class="fill" src="/assets/logo-white.png" width="760" height="247" alt=""></div></div>
 <a class="skip" href="#main">Skip to content</a>
-
-<div class="ribbon"><span class="dot"></span>NC licensed home care in Charlotte. <b>Accepting new clients and scheduling consultations now.</b></div>
 
 <header class="topbar">
   <div class="shell topbar-inner">
     <a class="logo" href="/" aria-label="Neubright Home Care home"><img src="/assets/logo.png" width="520" height="227" alt="Neubright Home Care"></a>
     <button class="navtoggle" aria-expanded="false" aria-controls="mainnav" aria-label="Menu"><span></span><span></span></button>
     <nav class="nav" id="mainnav" aria-label="Main">
-      <a href="/#services">Care services</a>
+      <div class="has-sub"><a href="/services/">Care services</a><div class="sub"><a href="/services/personal-care">Personal care</a><a href="/services/companion-care">Companion care</a><a href="/services/respite-care">Respite care</a><a href="/services/senior-transportation">Senior transportation</a><a href="/services/homemaking">Homemaking</a><a href="/services/adults-with-disabilities">Adults with disabilities</a><a href="/services/elderly-care-at-home">Care for an aging parent</a></div></div>
       <a href="/#how">How it works</a>
       <a href="/#area">Where we serve</a>
       <a href="/faq">FAQ</a>
@@ -117,7 +118,7 @@
     <h2 class="h-lg">Not sure yet whether you need help?</h2>
     <p class="lede">That is the most common place to start. Tell us what is going on and we will give you an honest read, including if the answer is that you do not need us yet.</p>
     <div class="actions">
-      <a class="btn btn-sky" href="/request-care">Request care </a>
+      <a class="btn btn-white" href="/request-care">Request care </a>
       <a class="btn btn-ghost" href="tel:+19804492559">Call (980) 449-2559</a>
     </div>
   </div>
@@ -129,17 +130,19 @@
   <div class="shell">
     <div class="foot-cols">
       <div>
-        <a class="logo" href="/" aria-label="Neubright Home Care home"><img src="/assets/logo.png" width="520" height="227" alt="Neubright Home Care"></a>
+        <a class="logo" href="/" aria-label="Neubright Home Care home"><img src="/assets/logo-white.png" width="760" height="247" alt="Neubright Home Care"></a>
         <p class="foot-addr">6000 Fairview Road, Suite 1200<br>Charlotte, NC 28210<br>
-        <a href="tel:+19804492559">(980) 449-2559</a><br><a href="mailto:care@neubright.com">care@neubright.com</a></p>
+        <a href="tel:+19804492559">(980) 449-2559</a><br><a href="mailto:care@neubright.com">care@neubright.com</a><br>Monday to Saturday, 8am to 5pm</p>
       </div>
       <nav aria-label="Care services">
         <p class="foot-h">Care services</p>
         <div class="foot-list">
-          <a href="/services/respite-care">Respite care</a>
-          <a href="/services/companion-care">Companion care</a>
           <a href="/services/personal-care">Personal care</a>
+          <a href="/services/companion-care">Companion care</a>
+          <a href="/services/respite-care">Respite care</a>
           <a href="/services/senior-transportation">Senior transportation</a>
+          <a href="/services/homemaking">Homemaking</a>
+          <a href="/services/adults-with-disabilities">Adults with disabilities</a>
           <a href="/services/elderly-care-at-home">Care for an aging parent</a>
         </div>
       </nav>
