@@ -36,3 +36,18 @@ document.querySelectorAll('.chooser').forEach(function(c){
   b.forEach(function(x, i){ x.addEventListener('click', function(){ show(i); }); });
   show(0);
 });
+
+/* Careers form: catch a resume that is the wrong kind or too big, and stop double sends */
+(function(){
+  var f = document.querySelector('.apply'); if (!f) return;
+  var i = f.querySelector('[type=file]'), e = f.querySelector('.err'), b = f.querySelector('[type=submit]');
+  function check(){
+    var x = i.files[0], m = '';
+    if (x && !/\.(pdf|docx?)$/i.test(x.name)) m = 'Please choose a PDF or Word file.';
+    else if (x && x.size > 7e6) m = 'That file is over 7 MB. Please choose a smaller one.';
+    e.textContent = m; i.setCustomValidity(m);
+  }
+  i.addEventListener('change', check);
+  f.addEventListener('submit', function(){ b.disabled = true; b.textContent = 'Sending'; });
+  addEventListener('pageshow', function(){ b.disabled = false; b.textContent = 'Send application'; });
+})();
