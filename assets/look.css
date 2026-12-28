@@ -124,6 +124,7 @@ main section li h3+p{margin-top:.3rem}
  main,footer{text-align:center}
  main .lede,main p,.cta h2{margin-inline:auto}
  .article>:is(p,ul):not(.notice,.back){text-align:left}
+.crumbs a{padding-block:.35rem}
  .crumbs,.actions,.townlist,.opts,.related .shell{justify-content:center}
  .foot-list{justify-items:center}footer .logo img{margin-inline:auto}
  .hearts li,.fitpanel li{padding-left:0}
