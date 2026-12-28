@@ -120,6 +120,7 @@ main section li h3+p{margin-top:.3rem}
 .o4 .postphoto{border-radius:50%/26%;margin-top:2rem}
 @media (max-width:900px){.o4 .section.band{border-radius:50%/34px}.o4 .pagehead.plain{border-radius:0 0 50% 50%/0 0 34px 34px}.o4 .postphoto{border-radius:50%/14%}.o4 .fitpanel,.o4 .formpanel,.o4 .svclist .ph{border-radius:32px}}
 main p a:not(.btn,.textlink,.phone){text-decoration:underline;text-underline-offset:.15em}
+.twocol .next{margin-top:.8rem}
 /* phones: everything on the center line, except article and policy text */
 @media (max-width:700px){
  main,footer{text-align:center}
