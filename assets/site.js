@@ -49,7 +49,7 @@ document.querySelectorAll('.chooser').forEach(function(c){
   }
   i.addEventListener('change', check);
   f.addEventListener('submit', function(){ b.disabled = true; b.textContent = 'Sending'; });
-  addEventListener('pageshow', function(){ b.disabled = false; b.textContent = 'Send application'; });
+  addEventListener('pageshow', function(){ b.disabled = false; b.textContent = 'Send Application'; });
 })();
 
 /* Google Analytics: visits and phone taps queue right away, the library loads on first touch or 2s after the page */
