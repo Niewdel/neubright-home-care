@@ -51,3 +51,29 @@ document.querySelectorAll('.chooser').forEach(function(c){
   f.addEventListener('submit', function(){ b.disabled = true; b.textContent = 'Sending'; });
   addEventListener('pageshow', function(){ b.disabled = false; b.textContent = 'Send application'; });
 })();
+
+/* Google Analytics: visits and phone taps queue right away, the library loads on first touch or 2s after the page */
+(function(){
+  if (location.hostname !== 'neubright.com') return;
+  var id = 'G-CN897C6W7Z', gone = false;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', id);
+  function load(){
+    if (gone) return;
+    gone = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+    document.head.appendChild(s);
+  }
+  ['pointerdown', 'pointermove', 'touchstart', 'scroll', 'keydown'].forEach(function(n){ addEventListener(n, load, { once: true, passive: true }); });
+  if (document.readyState === 'complete') setTimeout(load, 2000);
+  else addEventListener('load', function(){ setTimeout(load, 2000); });
+  document.addEventListener('click', function(e){
+    if (!e.target.closest('a[href^="tel:"]')) return;
+    try { if (sessionStorage.getItem('called')) return; sessionStorage.setItem('called', '1'); } catch (x) {}
+    gtag('event', 'click_to_call', { transport_type: 'beacon' });
+  });
+})();
