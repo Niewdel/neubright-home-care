@@ -14,11 +14,12 @@
 <meta property="og:title" content="Home Care in Pineville, NC | Neubright Home Care">
 <meta property="og:description" content="Licensed home care in Pineville, NC. Personal care, companion care, respite and rides to appointments, with a care plan written by a registered nurse.">
 <meta property="og:url" content="https://neubright.com/areas/pineville">
-<meta property="og:image" content="https://neubright.com/assets/caregiver.jpg">
-<meta property="og:image:width" content="1402">
-<meta property="og:image:height" content="1122">
-<meta property="og:image:alt" content="A caregiver walking arm in arm with an older woman on a front porch">
+<meta property="og:image" content="https://neubright.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neubright Home Care, home care in Charlotte, NC">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://neubright.com/assets/share.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,93 +27,101 @@
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/look.css">
 <script>try{if(sessionStorage.getItem("nb")){sessionStorage.removeItem("nb");document.documentElement.className="arriving"}}catch(e){}</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Home care in Pineville",
-  "serviceType": "Home care",
-  "description": "Licensed home care in Pineville, NC. Personal care, companion care, respite and rides to appointments, with a care plan written by a registered nurse.",
-  "url": "https://neubright.com/areas/pineville",
-  "provider": {
-    "@type": "LocalBusiness",
-    "@id": "https://neubright.com/#business",
-    "name": "Neubright Home Care",
-    "url": "https://neubright.com/",
-    "telephone": "+1-980-449-2559",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "6000 Fairview Road, Suite 1200",
-      "addressLocality": "Charlotte",
-      "addressRegion": "NC",
-      "postalCode": "28210",
-      "addressCountry": "US"
-    },
-    "image": "https://neubright.com/assets/caregiver.jpg"
-  },
-  "areaServed": {
-    "@type": "Place",
-    "name": "Pineville, North Carolina"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Does Neubright provide home care in Pineville?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Neubright Home Care serves Pineville from its office in South Charlotte. We are a licensed North Carolina home care agency, License HC8606."
+      "@type": "LocalBusiness",
+      "@id": "https://neubright.com/#business",
+      "name": "Neubright Home Care",
+      "url": "https://neubright.com/",
+      "telephone": "+19804492559",
+      "email": "care@neubright.com",
+      "image": "https://neubright.com/assets/caregiver.jpg",
+      "logo": "https://neubright.com/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6000 Fairview Road, Suite 1200",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28210",
+        "addressCountry": "US"
       }
     },
     {
-      "@type": "Question",
-      "name": "What kinds of care can I get at home in Pineville?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Personal care, companion care, homemaking, rides to appointments, and respite for family caregivers. All of it is non-medical care provided in the home."
+      "@type": "Service",
+      "@id": "https://neubright.com/areas/pineville#service",
+      "name": "Home care in Pineville",
+      "serviceType": "Home care",
+      "description": "Licensed home care in Pineville, NC. Personal care, companion care, respite and rides to appointments, with a care plan written by a registered nurse.",
+      "url": "https://neubright.com/areas/pineville",
+      "provider": {
+        "@id": "https://neubright.com/#business"
+      },
+      "areaServed": {
+        "@type": "Place",
+        "name": "Pineville, North Carolina"
       }
     },
     {
-      "@type": "Question",
-      "name": "How do I get started?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Call (980) 449-2559 or send the request form. The first call takes about fifteen minutes, and nothing is signed or charged. If it looks like a fit, our registered nurse visits the home and writes a care plan."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://neubright.com/"
+      "@type": "FAQPage",
+      "@id": "https://neubright.com/areas/pineville#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Neubright provide home care in Pineville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Neubright Home Care serves Pineville from its office in South Charlotte. We are a licensed North Carolina home care agency, License HC8606."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What kinds of care can I get at home in Pineville?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Personal care, companion care, homemaking, rides to appointments, and respite for family caregivers. All of it is non-medical care provided in the home."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I get started?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call (980) 449-2559 or send the request form. The first call takes about fifteen minutes, and nothing is signed or charged. If it looks like a fit, our registered nurse visits the home and writes a care plan."
+          }
+        }
+      ]
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Pineville",
-      "item": "https://neubright.com/areas/pineville"
+      "@type": "BreadcrumbList",
+      "@id": "https://neubright.com/areas/pineville#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://neubright.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pineville",
+          "item": "https://neubright.com/areas/pineville"
+        }
+      ]
     }
   ]
 }
 </script>
 </head>
 <body class="o4">
-<div class="loader" aria-hidden="true"><div class="loader-mark"><img class="dim" src="/assets/logo-white.png" width="760" height="247" alt=""><img class="fill" src="/assets/logo-white.png" width="760" height="247" alt=""></div></div>
+<div class="loader" aria-hidden="true"><div class="loader-mark"><span class="dim"></span><span class="fill"></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">

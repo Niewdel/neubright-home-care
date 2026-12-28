@@ -2,9 +2,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "redirects": [
-    { "source": "/services", "destination": "/#services", "permanent": true },
-    { "source": "/contact", "destination": "/#contact", "permanent": true },
-    { "source": "/contact-us", "destination": "/#contact", "permanent": true },
+    { "source": "/contact", "destination": "/request-care", "permanent": true },
+    { "source": "/contact-us", "destination": "/request-care", "permanent": true },
     { "source": "/areas", "destination": "/#area", "permanent": true },
     { "source": "/jobs", "destination": "/careers", "permanent": true }
   ],

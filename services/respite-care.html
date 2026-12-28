@@ -14,11 +14,12 @@
 <meta property="og:title" content="Respite Care in Charlotte, NC | Neubright Home Care">
 <meta property="og:description" content="In-home respite care in Charlotte. A screened Neubright caregiver steps in so the family member doing most of the caring can rest, work or get away.">
 <meta property="og:url" content="https://neubright.com/services/respite-care">
-<meta property="og:image" content="https://neubright.com/assets/caregiver.jpg">
-<meta property="og:image:width" content="1402">
-<meta property="og:image:height" content="1122">
-<meta property="og:image:alt" content="A caregiver walking arm in arm with an older woman on a front porch">
+<meta property="og:image" content="https://neubright.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Neubright Home Care, home care in Charlotte, NC">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://neubright.com/assets/share.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,107 +27,121 @@
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/look.css">
 <script>try{if(sessionStorage.getItem("nb")){sessionStorage.removeItem("nb");document.documentElement.className="arriving"}}catch(e){}</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Respite Care",
-  "serviceType": "Respite Care",
-  "description": "In-home respite care in Charlotte. A screened Neubright caregiver steps in so the family member doing most of the caring can rest, work or get away.",
-  "url": "https://neubright.com/services/respite-care",
-  "provider": {
-    "@type": "LocalBusiness",
-    "@id": "https://neubright.com/#business",
-    "name": "Neubright Home Care",
-    "url": "https://neubright.com/",
-    "telephone": "+1-980-449-2559",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "6000 Fairview Road, Suite 1200",
-      "addressLocality": "Charlotte",
-      "addressRegion": "NC",
-      "postalCode": "28210",
-      "addressCountry": "US"
-    },
-    "image": "https://neubright.com/assets/caregiver.jpg"
-  },
-  "areaServed": [
+  "@graph": [
     {
-      "@type": "City",
-      "name": "Charlotte"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "Mecklenburg County"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is respite care?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Respite care is short-term relief for a family caregiver. A trained caregiver looks after your family member at home for a set block of time so you can rest, work, travel or handle your own appointments."
+      "@type": "LocalBusiness",
+      "@id": "https://neubright.com/#business",
+      "name": "Neubright Home Care",
+      "url": "https://neubright.com/",
+      "telephone": "+19804492559",
+      "email": "care@neubright.com",
+      "image": "https://neubright.com/assets/caregiver.jpg",
+      "logo": "https://neubright.com/assets/logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6000 Fairview Road, Suite 1200",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28210",
+        "addressCountry": "US"
       }
     },
     {
-      "@type": "Question",
-      "name": "How many hours of respite care can I book?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "As few or as many as you need, from four hours a week to a full weekend away. Care is scheduled seven days a week."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is in-home respite care the same as a short stay in a facility?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. With in-home respite the caregiver comes to your family member, who stays at home with their own bed, routine and belongings. Some facilities offer short respite stays, which means a temporary move."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can respite care become regular care later?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. You can start with respite and add hours as needs change. The care plan is updated when the need changes."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://neubright.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
+      "@type": "Service",
+      "@id": "https://neubright.com/services/respite-care#service",
       "name": "Respite Care",
-      "item": "https://neubright.com/services/respite-care"
+      "serviceType": "Respite Care",
+      "description": "In-home respite care in Charlotte. A screened Neubright caregiver steps in so the family member doing most of the caring can rest, work or get away.",
+      "url": "https://neubright.com/services/respite-care",
+      "provider": {
+        "@id": "https://neubright.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Charlotte"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Mecklenburg County"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://neubright.com/services/respite-care#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is respite care?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Respite care is short-term relief for a family caregiver. A trained caregiver looks after your family member at home for a set block of time so you can rest, work, travel or handle your own appointments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many hours of respite care can I book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As few or as many as you need, from four hours a week to a full weekend away. Care is scheduled seven days a week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is in-home respite care the same as a short stay in a facility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. With in-home respite the caregiver comes to your family member, who stays at home with their own bed, routine and belongings. Some facilities offer short respite stays, which means a temporary move."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can respite care become regular care later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can start with respite and add hours as needs change. The care plan is updated when the need changes."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://neubright.com/services/respite-care#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://neubright.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Care Services",
+          "item": "https://neubright.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Respite Care",
+          "item": "https://neubright.com/services/respite-care"
+        }
+      ]
     }
   ]
 }
 </script>
 </head>
 <body class="o4">
-<div class="loader" aria-hidden="true"><div class="loader-mark"><img class="dim" src="/assets/logo-white.png" width="760" height="247" alt=""><img class="fill" src="/assets/logo-white.png" width="760" height="247" alt=""></div></div>
+<div class="loader" aria-hidden="true"><div class="loader-mark"><span class="dim"></span><span class="fill"></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="topbar">

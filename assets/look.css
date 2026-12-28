@@ -1,6 +1,7 @@
 /* Brand from his logo file: sky #38b6ff, white, heart, soft corners, Lato. No navy. */
 :root{--sky:#38b6ff;--navy:#22303a;--navy-2:#22303a;--navy-3:#22303a;--ink:#4a5963;--ink-soft:#5c6c77;--sky-deep:#0a6fae;--sky-pale:#bfe6ff;--mist:#eff9ff;--haze:#dff3ff;--line:#d6ecfa;
 --serif:'Lato',system-ui,sans-serif;--sans:'Lato',system-ui,sans-serif;--r:28px;--shell:min(1200px,100% - 3rem);--gap:clamp(4.5rem,9vw,8rem)}
+html,body{overscroll-behavior:none}
 body{font-size:1.125rem;overflow-x:clip}
 h1,h2{font-weight:400;letter-spacing:-.025em;line-height:1.12}
 h3{font-weight:700;font-size:1.25rem}
@@ -55,7 +56,7 @@ main ol,main section ul{list-style:none}
 /* page change */
 .loader{position:fixed;inset:0;z-index:200;background:var(--sky);display:grid;place-content:center;transform:translateY(100%);visibility:hidden}
 .loader-mark{position:relative;width:min(62vw,330px)}
-.loader img{width:100%}.loader .dim{opacity:.35}
+.loader-mark span{display:block;aspect-ratio:760/247;background:url(/assets/logo-white.png) center/contain no-repeat}.loader .dim{opacity:.35}
 .loader .fill{position:absolute;inset:0;clip-path:inset(0 100% 0 0)}
 .leaving .loader{visibility:visible;transform:none;transition:transform .42s cubic-bezier(.65,0,.2,1)}
 .leaving .fill{animation:nbfill .6s cubic-bezier(.4,0,.2,1) .3s forwards}
@@ -64,16 +65,13 @@ main ol,main section ul{list-style:none}
 @keyframes nbfill{to{clip-path:inset(0)}}
 @keyframes nbaway{from{transform:none;visibility:visible}to{transform:translateY(-100%);visibility:hidden}}
 @media (prefers-reduced-motion:reduce){.loader{display:none}}
-/* preview switcher only */
-.pick{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:150;display:flex;align-items:center;gap:.25rem;background:#fff;border-radius:99px;padding:.35rem .4rem .35rem 1rem;box-shadow:0 10px 40px rgba(34,48,58,.3);font-size:.9rem;font-weight:700;color:var(--navy)}
-.pick a{width:2.1rem;height:2.1rem;display:grid;place-items:center;border-radius:50%;color:var(--navy)}.pick a:hover{background:var(--haze);text-decoration:none}.pick a[aria-current]{background:var(--sky)}
 @media (max-width:1080px) and (min-width:901px){.nav{gap:.9rem}}
 @media (max-width:900px){
- .topbar-inner{min-height:72px}
+ .topbar-inner{min-height:64px}.logo img{height:44px}
  .sub{position:static;visibility:visible;opacity:1;width:auto;box-shadow:none;padding:0 0 .6rem;border-radius:0}
  .nav .sub a:not(.btn){padding:.5rem .9rem;font-size:1rem}
  .has-sub>a{border:0!important;display:block}
- .nav{max-height:calc(100dvh - 72px);overflow:auto}
+ .nav{max-height:calc(100dvh - 64px);overflow:auto}
  .svclist,.svclist li:first-child{grid-template-columns:1fr;gap:2.5rem}.svclist li:first-child{gap:1.5rem}
 }
 @media (max-width:340px){.logo img{height:42px}h1{overflow-wrap:break-word}.shell{--shell:calc(100% - 1.5rem)}}
@@ -121,3 +119,18 @@ main section li h3+p{margin-top:.3rem}
 .o4 .postlist .ph{border-radius:50%;aspect-ratio:1;max-width:420px;width:100%;margin-inline:auto}
 .o4 .postphoto{border-radius:50%/26%;margin-top:2rem}
 @media (max-width:900px){.o4 .section.band{border-radius:50%/34px}.o4 .pagehead.plain{border-radius:0 0 50% 50%/0 0 34px 34px}.o4 .postphoto{border-radius:50%/14%}.o4 .fitpanel,.o4 .formpanel,.o4 .svclist .ph{border-radius:32px}}
+/* phones: everything on the center line, except article and policy text */
+@media (max-width:700px){
+ main,footer{text-align:center}
+ main .lede,main p,.cta h2{margin-inline:auto}
+ .article>:is(p,ul):not(.notice,.back){text-align:left}
+ .crumbs,.actions,.townlist,.opts,.related .shell{justify-content:center}
+ .foot-list{justify-items:center}footer .logo img{margin-inline:auto}
+ .hearts li,.fitpanel li{padding-left:0}
+ .hearts li::before,.fitpanel li::before{position:static;display:block;margin:0 auto .6rem}
+ .ticks li,.panel li{grid-template-columns:minmax(0,1fr);justify-items:center;gap:.5rem}
+ .h4how ol{border-left:0;padding-left:0}
+ .q summary{flex-direction:column;gap:.35rem}
+ .apply :is(input,textarea){text-align:center}
+ .opt{justify-content:center}
+}
