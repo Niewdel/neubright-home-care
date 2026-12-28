@@ -1,4 +1,7 @@
 /* Neubright Home Care. Colors, fonts and wordmark are Carlo's originals. */
+@font-face{font-family:'Lato';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/lato-400.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/lato-700.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-style:normal;font-weight:900;font-display:swap;src:url(/assets/fonts/lato-900.woff2) format('woff2')}
 :root{
   --navy:#0f2233; --navy-2:#16304a; --navy-3:#0a1826;
   --ink:#41586b; --ink-soft:#597085;
